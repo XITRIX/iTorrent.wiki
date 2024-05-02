@@ -1,0 +1,1 @@
+iTorrent gathers solely anonymized analytics data from users' devices to improve the app's quality through Firebase Analytics and Crashlytics.
